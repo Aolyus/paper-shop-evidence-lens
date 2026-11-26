@@ -1,0 +1,23 @@
+{
+  "name": "paper-shop-evidence-lens",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Main out/video.mp4",
+    "typecheck": "tsc --noEmit",
+    "still": "remotion still src/index.ts Main out/poster.png --frame 90"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.534",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "4.0.534"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "~5.9.3"
+  }
+}
